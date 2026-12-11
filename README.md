@@ -1,6 +1,6 @@
 # BobToken — ERC-20 from scratch
 
-[![Tests](https://github.com/ethbob/erc20-from-scratch/actions/workflows/test.yml/badge.svg)](https://github.com/ethbob/erc20-from-scratch/actions/workflows/test.yml)
+[![Tests](https://github.com/ethbob/Bob-Token/actions/workflows/test.yml/badge.svg)](https://github.com/ethbob/Bob-Token/actions/workflows/test.yml)
 ![Solidity](https://img.shields.io/badge/Solidity-0.8.24-363636?logo=solidity)
 ![Foundry](https://img.shields.io/badge/Built%20with-Foundry-FFDB1C)
 
@@ -68,8 +68,8 @@ foundryup
 **Clone, install, build, test:**
 
 ```bash
-git clone --recursive https://github.com/ethbob/erc20-from-scratch.git
-cd erc20-from-scratch
+git clone --recursive https://github.com/ethbob/Bob-Token.git
+cd Bob-Token
 forge build
 forge test -vv
 ```
